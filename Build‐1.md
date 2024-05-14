@@ -16,3 +16,9 @@ The choice to keep the player on an arc shaped track primarily game from the set
 
 # Build Download
 https://aquaphoenix101.itch.io/earthdefender-build-1
+
+# What's next ?
+* Better looking art
+* Different Enemy Types
+* Alternate game mode (protect the Earth from bullets)
+* Power-ups
