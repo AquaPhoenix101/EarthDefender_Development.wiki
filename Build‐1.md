@@ -13,3 +13,6 @@ While wanting to keep the assets simple for the sake of time, I was still cogniz
 
 ## Gameplay
 The choice to keep the player on an arc shaped track primarily game from the setting of being in space. With how the player is currently placed in relation to the Earth, the arc is meant to be Earth's orbit - keeping the player inside as they dodge enemy fire.
+
+# Build Download
+https://aquaphoenix101.itch.io/earthdefender-build-1
