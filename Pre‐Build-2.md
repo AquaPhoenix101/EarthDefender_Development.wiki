@@ -15,3 +15,6 @@ This design is not final, but I still want to keep with the shape theory - with 
 ## Triple Shot !
 * Dropped by the new enemy type
 * Gives the player a triple shot attack for a limited time
+* Notice the 6 green pellets ?
+
+![image](https://github.com/AquaPhoenix101/EarthDefender_Development/assets/77979791/177f16db-2680-46bf-9d06-4b0e6eeb3368)
