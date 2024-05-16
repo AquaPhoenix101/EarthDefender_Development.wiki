@@ -18,3 +18,7 @@ This design is not final, but I still want to keep with the shape theory - with 
 * Notice the 6 green pellets ?
 
 ![image](https://github.com/AquaPhoenix101/EarthDefender_Development/assets/77979791/177f16db-2680-46bf-9d06-4b0e6eeb3368)
+
+# What's Next ?
+
+* More art is my next priority - or at least a more stable art direction, everything so far is subject to change but the space theme will be staying
