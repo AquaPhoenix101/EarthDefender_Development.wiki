@@ -11,13 +11,22 @@ Some small updates, but not quite where I want to be before making the next buil
 This design is not final, but I still want to keep with the shape theory - with this stronger enemy, the triangle element is still there; it's bigger size and multiple colors easily indicate to the player the threat it poses.
 
 
-# First PowerUp
-## Triple Shot !
+# PowerUps On The Scene !
+## Triple Shot
 * Dropped by the new enemy type
 * Gives the player a triple shot attack for a limited time
 * Notice the 6 green pellets ?
 
 ![image](https://github.com/AquaPhoenix101/EarthDefender_Development/assets/77979791/177f16db-2680-46bf-9d06-4b0e6eeb3368)
+
+## Moving Wall
+* Dropped by the new enemy type
+* Gives the player temporary "Wall Shots" - tall vertical beams that easily wipe out hoards of enemies
+
+
+## Circle Blast
+* Dropped by the new enemy type
+* Shoots a large circle great for taking out bunches of enemies
 
 # What's Next ?
 
