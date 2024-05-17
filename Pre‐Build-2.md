@@ -23,10 +23,15 @@ This design is not final, but I still want to keep with the shape theory - with 
 * Dropped by the new enemy type
 * Gives the player temporary "Wall Shots" - tall vertical beams that easily wipe out hoards of enemies
 
+![image](https://github.com/AquaPhoenix101/EarthDefender_Development/assets/77979791/63d3dfe0-1e55-4e61-96d2-6190c4a84beb)
+
 
 ## Circle Blast
 * Dropped by the new enemy type
 * Shoots a large circle great for taking out bunches of enemies
+
+![image](https://github.com/AquaPhoenix101/EarthDefender_Development/assets/77979791/74fdd407-2366-4005-97e6-abef7816acb8)
+
 
 # What's Next ?
 
