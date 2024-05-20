@@ -15,13 +15,13 @@ This design is not final, but I still want to keep with the shape theory - with 
 ## Triple Shot
 * Dropped by the new enemy type
 * Gives the player a triple shot attack for a limited time
-* Notice the 6 green pellets ?
+* Notice the groups of 3 shots ??
 
 ![image](https://github.com/AquaPhoenix101/EarthDefender_Development/assets/77979791/177f16db-2680-46bf-9d06-4b0e6eeb3368)
 
 ## Moving Wall
 * Dropped by the new enemy type
-* Gives the player temporary "Wall Shots" - tall vertical beams that easily wipe out hoards of enemies
+* Gives the player temporary "Wall Shots" - tall vertical beams that easily wipe out hoards of enemies...it also destroys their bullets !
 
 ![image](https://github.com/AquaPhoenix101/EarthDefender_Development/assets/77979791/63d3dfe0-1e55-4e61-96d2-6190c4a84beb)
 
@@ -29,6 +29,8 @@ This design is not final, but I still want to keep with the shape theory - with 
 ## Circle Blast
 * Dropped by the new enemy type
 * Shoots a large circle great for taking out bunches of enemies
+* Get larger and larger the longer it's on screen - a laser snowball !!
+* The snowball also deletes enemy bullets...but you're rarely find this powerup...
 
 ![image](https://github.com/AquaPhoenix101/EarthDefender_Development/assets/77979791/74fdd407-2366-4005-97e6-abef7816acb8)
 
